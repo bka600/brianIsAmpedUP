@@ -3,7 +3,7 @@ from playwright.sync_api import Page, expect
 from utils.constants import INVENTORY_URL
 from utils.helpers import InventoryPage, LoginPage, Navigation, login
 
-def test_tc_010_standard_user_checkout(page: Page, problem_user_credentials):
+def test_tc_010_problem_user_checkout(page: Page, problem_user_credentials):
     """
     TC-010: Standard User Checkout (SCN-010)
     Preconditions: User is on the login page with valid credentials.
