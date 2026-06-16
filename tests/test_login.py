@@ -1,8 +1,7 @@
 from playwright.sync_api import Page, expect
 
-from conftest import INVENTORY_URL, LOCKED_OUT_ERROR
-from helpers import InventoryPage, LoginPage, Navigation, login
-
+from utils.constants import INVENTORY_URL, LOCKED_OUT_ERROR
+from utils.helpers import InventoryPage, LoginPage, Navigation, login
 
 def test_tc_001_standard_user_login(page: Page, standard_user_credentials):
     """
